@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 11:45",
+  "updated_at": "2026-11-29 10:52",
   "vendors": [
     {
       "vendor": "Anthropic",
@@ -193,8 +193,8 @@
         {
           "id": "deepseek/deepseek-r1-0528",
           "name": "DeepSeek: R1 0528",
-          "input_price": 0.571,
-          "output_price": 2.286,
+          "input_price": 0.5,
+          "output_price": 2.18,
           "context_length": 163840,
           "is_free": false,
           "openrouter_url": "https://openrouter.ai/models/deepseek/deepseek-r1-0528",
@@ -205,8 +205,8 @@
         {
           "id": "deepseek/deepseek-v4-pro",
           "name": "DeepSeek: DeepSeek V4 Pro 0423",
-          "input_price": 0.4007,
-          "output_price": 1.5509,
+          "input_price": 0.89,
+          "output_price": 1.5069,
           "context_length": 1048576,
           "is_free": false,
           "openrouter_url": "https://openrouter.ai/models/deepseek/deepseek-v4-pro",
@@ -397,7 +397,7 @@
           "id": "nvidia/nemotron-3-ultra-550b-a55b",
           "name": "NVIDIA: Nemotron 3 Ultra",
           "input_price": 0.5,
-          "output_price": 2.2,
+          "output_price": 2.15,
           "context_length": 262144,
           "is_free": false,
           "openrouter_url": "https://openrouter.ai/models/nvidia/nemotron-3-ultra-550b-a55b",
