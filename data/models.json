@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05 11:22",
+  "updated_at": "2026-12-06 11:00",
   "vendors": [
     {
       "vendor": "Anthropic",
@@ -205,8 +205,8 @@
         {
           "id": "deepseek/deepseek-v4-pro",
           "name": "DeepSeek: DeepSeek V4 Pro 0423",
-          "input_price": 0.524,
-          "output_price": 1.5639,
+          "input_price": 0.89,
+          "output_price": 1.5069,
           "context_length": 1048576,
           "is_free": false,
           "openrouter_url": "https://openrouter.ai/models/deepseek/deepseek-v4-pro",
@@ -289,16 +289,16 @@
           "description": "Pixtral Large 2502 is the February 2025 version of Mistral AI's large multimodal model, following [Pixtral Large 2411](https://openrouter.ai/mistralai/pixtral-large-2411). It accepts text and image input, including documents, charts, and natural images,..."
         },
         {
-          "id": "mistralai/mistral-large-2407",
-          "name": "Mistral Large 2407",
-          "input_price": 2.0,
-          "output_price": 6.0,
-          "context_length": 131072,
+          "id": "mistralai/mistral-medium-3-5:batch",
+          "name": "Mistral: Mistral Medium 3.5 (batch)",
+          "input_price": 0.75,
+          "output_price": 3.75,
+          "context_length": 262144,
           "is_free": false,
-          "openrouter_url": "https://openrouter.ai/models/mistralai/mistral-large-2407",
+          "openrouter_url": "https://openrouter.ai/models/mistralai/mistral-medium-3-5:batch",
           "tier": "low",
           "omniscience_index": 1.8,
-          "description": "This is Mistral AI's flagship model, Mistral Large 2 (version mistral-large-2407). It's a proprietary weights-available model and excels at reasoning, code, JSON, chat, and more. Read the launch announcement [here](https://mistral.ai/news/mistral-large-2407/)...."
+          "description": "Mistral Medium 3.5 is a dense 128B instruction-following model from Mistral AI. It supports text and image inputs with text output, and is designed for agentic workflows, coding, and complex..."
         }
       ]
     },
