@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06 11:00",
+  "updated_at": "2026-12-07 11:02",
   "vendors": [
     {
       "vendor": "Anthropic",
@@ -181,7 +181,7 @@
         {
           "id": "deepseek/deepseek-v4-pro-0813",
           "name": "DeepSeek: DeepSeek V4 Pro 0813",
-          "input_price": 0.1307,
+          "input_price": 0.3,
           "output_price": 4.4,
           "context_length": 1048576,
           "is_free": false,
