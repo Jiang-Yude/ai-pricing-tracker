@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 17:27",
+  "updated_at": "2026-12-14 17:52",
   "vendors": [
     {
       "vendor": "Anthropic",
@@ -205,8 +205,8 @@
         {
           "id": "deepseek/deepseek-v4-pro",
           "name": "DeepSeek: DeepSeek V4 Pro 0423",
-          "input_price": 0.89,
-          "output_price": 1.5069,
+          "input_price": 0.8654,
+          "output_price": 1.5228,
           "context_length": 1048576,
           "is_free": false,
           "openrouter_url": "https://openrouter.ai/models/deepseek/deepseek-v4-pro",
